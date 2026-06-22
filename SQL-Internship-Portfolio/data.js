@@ -126,7 +126,7 @@ const PROJECTS_DATA = [
     "githubRepo": "https://github.com/VIJAYAPANDIANT/Online-Retail-Sales-Database-Design"
   },
   {
-    "id": "el-sql-task1",
+    "id": "sql-task-1",
     "displayName": "SQL Task 1",
     "category": "Internship Task",
     "taskNumber": 1,
@@ -141,7 +141,7 @@ const PROJECTS_DATA = [
     "githubRepo": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task1"
   },
   {
-    "id": "el-sql-task2",
+    "id": "sql-task-2",
     "displayName": "SQL Task 2",
     "category": "Internship Task",
     "taskNumber": 2,
@@ -156,7 +156,7 @@ const PROJECTS_DATA = [
     "githubRepo": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task2"
   },
   {
-    "id": "el-sql-task3",
+    "id": "sql-task-3",
     "displayName": "SQL Task 3",
     "category": "Internship Task",
     "taskNumber": 3,
@@ -171,7 +171,7 @@ const PROJECTS_DATA = [
     "githubRepo": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task3"
   },
   {
-    "id": "el-sql-task4",
+    "id": "sql-task-4",
     "displayName": "SQL Task 4",
     "category": "Internship Task",
     "taskNumber": 4,
@@ -186,7 +186,7 @@ const PROJECTS_DATA = [
     "githubRepo": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task4"
   },
   {
-    "id": "el-sql-task5",
+    "id": "sql-task-5",
     "displayName": "SQL Task 5",
     "category": "Internship Task",
     "taskNumber": 5,
@@ -201,7 +201,7 @@ const PROJECTS_DATA = [
     "githubRepo": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task5"
   },
   {
-    "id": "el-sql-task6",
+    "id": "sql-task-6",
     "displayName": "SQL Task 6",
     "category": "Internship Task",
     "taskNumber": 6,
@@ -216,7 +216,7 @@ const PROJECTS_DATA = [
     "githubRepo": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task6"
   },
   {
-    "id": "el-sql-task7",
+    "id": "sql-task-7",
     "displayName": "SQL Task 7",
     "category": "Internship Task",
     "taskNumber": 7,
@@ -231,7 +231,7 @@ const PROJECTS_DATA = [
     "githubRepo": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task7"
   },
   {
-    "id": "el-sql-task8",
+    "id": "sql-task-8",
     "displayName": "SQL Task 8",
     "category": "Internship Task",
     "taskNumber": 8,
@@ -246,7 +246,7 @@ const PROJECTS_DATA = [
     "githubRepo": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task8"
   },
   {
-    "id": "el-sql-task9",
+    "id": "sql-task-9",
     "displayName": "SQL Task 9",
     "category": "Internship Task",
     "taskNumber": 9,
@@ -261,7 +261,7 @@ const PROJECTS_DATA = [
     "githubRepo": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task9"
   },
   {
-    "id": "el-sql-task10",
+    "id": "sql-task-10",
     "displayName": "SQL Task 10",
     "category": "Internship Task",
     "taskNumber": 10,
@@ -276,7 +276,7 @@ const PROJECTS_DATA = [
     "githubRepo": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task10"
   },
   {
-    "id": "el-sql-task11",
+    "id": "sql-task-11",
     "displayName": "SQL Task 11",
     "category": "Internship Task",
     "taskNumber": 11,
@@ -291,7 +291,7 @@ const PROJECTS_DATA = [
     "githubRepo": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task11"
   },
   {
-    "id": "el-sql-task12",
+    "id": "sql-task-12",
     "displayName": "SQL Task 12",
     "category": "Internship Task",
     "taskNumber": 12,
@@ -306,7 +306,7 @@ const PROJECTS_DATA = [
     "githubRepo": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task12"
   },
   {
-    "id": "el-sql-task13",
+    "id": "sql-task-13",
     "displayName": "SQL Task 13",
     "category": "Internship Task",
     "taskNumber": 13,
@@ -321,7 +321,7 @@ const PROJECTS_DATA = [
     "githubRepo": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task13"
   },
   {
-    "id": "el-sql-task14",
+    "id": "sql-task-14",
     "displayName": "SQL Task 14",
     "category": "Internship Task",
     "taskNumber": 14,
@@ -336,7 +336,7 @@ const PROJECTS_DATA = [
     "githubRepo": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task14"
   },
   {
-    "id": "el-sql-task15",
+    "id": "sql-task-15",
     "displayName": "SQL Task 15",
     "category": "Internship Task",
     "taskNumber": 15,
@@ -351,7 +351,7 @@ const PROJECTS_DATA = [
     "githubRepo": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task15"
   },
   {
-    "id": "el-sql-task16",
+    "id": "sql-task-16",
     "displayName": "SQL Task 16",
     "category": "Internship Task",
     "taskNumber": 16,
