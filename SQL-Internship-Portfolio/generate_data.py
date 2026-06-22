@@ -6,22 +6,22 @@ GITHUB_REPOS = {
     "COVID-19 Data Analytics": "https://github.com/VIJAYAPANDIANT/COVID-19-Data-Analytics",
     "Hospital Management Database": "https://github.com/VIJAYAPANDIANT/Hospital-Management-Database",
     "Online Retail Sales Database Design": "https://github.com/VIJAYAPANDIANT/Online-Retail-Sales-Database-Design",
-    "EL SQL Task1": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task1",
-    "EL SQL Task2": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task2",
-    "EL SQL Task3": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task3",
-    "EL SQL Task4": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task4",
-    "EL SQL Task5": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task5",
-    "EL SQL Task6": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task6",
-    "EL SQL Task7": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task7",
-    "EL SQL Task8": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task8",
-    "EL SQL Task9": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task9",
-    "EL SQL Task10": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task10",
-    "EL SQL Task11": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task11",
-    "EL SQL Task12": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task12",
-    "EL SQL Task13": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task13",
-    "EL SQL Task14": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task14",
-    "EL SQL Task15": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task15",
-    "EL SQL Task16": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task16"
+    "SQL Task 1": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task1",
+    "SQL Task 2": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task2",
+    "SQL Task 3": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task3",
+    "SQL Task 4": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task4",
+    "SQL Task 5": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task5",
+    "SQL Task 6": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task6",
+    "SQL Task 7": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task7",
+    "SQL Task 8": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task8",
+    "SQL Task 9": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task9",
+    "SQL Task 10": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task10",
+    "SQL Task 11": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task11",
+    "SQL Task 12": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task12",
+    "SQL Task 13": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task13",
+    "SQL Task 14": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task14",
+    "SQL Task 15": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task15",
+    "SQL Task 16": "https://github.com/VIJAYAPANDIANT/Elevate-Labs-SQL-Task16"
 }
 
 def get_projects(commits_dir):
@@ -46,7 +46,13 @@ def get_projects(commits_dir):
         category = "Major Project"
         task_number = None
         
-        if "EL SQL Task" in project_name:
+        if "SQL Task" in project_name:
+            category = "Internship Task"
+            try:
+                task_number = int(project_name.replace("SQL Task", "").strip())
+            except ValueError:
+                task_number = project_name
+        elif "EL SQL Task" in project_name:
             category = "Internship Task"
             try:
                 task_number = int(project_name.replace("EL SQL Task", "").strip())
@@ -54,6 +60,15 @@ def get_projects(commits_dir):
                 task_number = project_name
         elif "Task" in project_name:
             category = "Internship Task"
+            try:
+                import re
+                nums = re.findall(r'\d+', project_name)
+                if nums:
+                    task_number = int(nums[0])
+                else:
+                    task_number = project_name
+            except ValueError:
+                task_number = project_name
             
         # Read README.md or Readme.md
         readme_content = ""
