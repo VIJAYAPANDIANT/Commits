@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vijayapandian T | SQL Internship & Database Engineering Portfolio</title>
+    <meta name="description" content="Explore my comprehensive SQL Internship Portfolio featuring database schema designs, advanced queries, and interactive data analytics.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Prism.js Syntax Highlighting Theme (Tomorrow Night / Dark Slate) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css">
+    
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Glow Elements -->
+    <div class="blob-bg blob-1"></div>
+    <div class="blob-bg blob-2"></div>
+    <div class="blob-bg blob-3"></div>
+
+    <!-- Main Container -->
+    <div class="app-container">
+        
+        <!-- Sidebar Navigation -->
+        <aside class="app-sidebar" id="appSidebar">
+            <div class="sidebar-header">
+                <div class="profile-avatar">
+                    <i class="fa-solid fa-database"></i>
+                </div>
+                <div class="profile-info">
+                    <h2>Vijayapandian T</h2>
+                    <p>SQL & Database Engineer</p>
+                </div>
+            </div>
+            
+            <div class="stats-mini">
+                <div class="stat-mini-item">
+                    <span class="stat-number">20</span>
+                    <span class="stat-label">Projects</span>
+                </div>
+                <div class="stat-mini-item">
+                    <span class="stat-number">50+</span>
+                    <span class="stat-label">Queries</span>
+                </div>
+            </div>
+
+            <!-- Filters -->
+            <div class="sidebar-filters">
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="searchInput" placeholder="Search queries, schemas, tasks...">
+                </div>
+                
+                <div class="filter-tabs">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="major">Major Projects</button>
+                    <button class="filter-btn" data-filter="tasks">Tasks (1-16)</button>
+                </div>
+            </div>
+
+            <!-- Project Navigation List -->
+            <nav class="project-nav" id="projectNavList">
+                <!-- Dynamically populated -->
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="https://github.com/VIJAYAPANDIANT" target="_blank" class="social-link"><i class="fa-brands fa-github"></i> GitHub</a>
+                <span class="status-badge"><span class="dot pulse"></span> Portfolio Live</span>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            
+            <!-- Dashboard View -->
+            <section id="dashboardView" class="view-section active">
+                <header class="dashboard-header">
+                    <div class="header-intro">
+                        <h1>SQL Internship Portfolio</h1>
+                        <p class="subtitle">A curation of professional database engineering schemas, optimized analytics queries, and internship database tasks.</p>
+                    </div>
+                    <div class="header-badge-container">
+                        <div class="badge-tag"><i class="fa-solid fa-graduation-cap"></i> SQL Intern</div>
+                    </div>
+                </header>
+
+                <!-- High-level KPI Stats Grid -->
+                <div class="kpi-grid">
+                    <div class="kpi-card">
+                        <div class="kpi-icon"><i class="fa-solid fa-diagram-project"></i></div>
+                        <div class="kpi-value">4</div>
+                        <div class="kpi-title">Core Systems</div>
+                        <div class="kpi-desc">Airline, COVID, Hospital, Retail</div>
+                    </div>
+                    <div class="kpi-card">
+                        <div class="kpi-icon"><i class="fa-solid fa-list-check"></i></div>
+                        <div class="kpi-value">16</div>
+                        <div class="kpi-title">Internship Tasks</div>
+                        <div class="kpi-desc">Schema design, index optimization, alters</div>
+                    </div>
+                    <div class="kpi-card">
+                        <div class="kpi-icon"><i class="fa-solid fa-terminal"></i></div>
+                        <div class="kpi-value">100%</div>
+                        <div class="kpi-title">Data Validation</div>
+                        <div class="kpi-desc">Strict constraint & trigger structures</div>
+                    </div>
+                    <div class="kpi-card">
+                        <div class="kpi-icon"><i class="fa-solid fa-code-merge"></i></div>
+                        <div class="kpi-value">50+</div>
+                        <div class="kpi-title">Unique Queries</div>
+                        <div class="kpi-desc">Optimized scripts & schema definitions</div>
+                    </div>
+                </div>
+
+                <!-- Showcase Highlight Grid -->
+                <h2 class="section-title">Major Database Architectures</h2>
+                <div class="highlight-grid" id="majorHighlightGrid">
+                    <!-- Dynamically populated with major projects -->
+                </div>
+
+                <!-- Complete Task List Grid -->
+                <div class="grid-header">
+                    <h2 class="section-title">SQL Internship Tasks (1 - 16)</h2>
+                    <span class="count-badge" id="tasksCountBadge">16 Tasks</span>
+                </div>
+                <div class="tasks-grid" id="tasksGrid">
+                    <!-- Dynamically populated with lab tasks -->
+                </div>
+            </section>
+
+            <!-- Project Detail Explorer View -->
+            <section id="explorerView" class="view-section">
+                <!-- Back Button for Mobile / Unified navigation -->
+                <div class="explorer-nav-top">
+                    <button class="back-btn" id="backToDashboardBtn">
+                        <i class="fa-solid fa-arrow-left"></i> Back to Overview
+                    </button>
+                    <div class="explorer-project-title-container">
+                        <h2 id="explorerProjName">Project Title</h2>
+                        <span class="category-pill" id="explorerProjCat">Category</span>
+                        <a id="explorerProjGitLink" href="#" target="_blank" class="github-repo-btn"><i class="fa-brands fa-github"></i> Repository</a>
+                    </div>
+                </div>
+
+                <div class="explorer-layout">
+                    <!-- Left Column: Documentation & README -->
+                    <div class="explorer-doc-panel card-glass">
+                        <div class="panel-header">
+                            <h3><i class="fa-solid fa-book-open"></i> Project README Documentation</h3>
+                        </div>
+                        <div class="panel-body markdown-body" id="readmeContentArea">
+                            <!-- Rendered Markdown -->
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Code Viewer & Interactive Console -->
+                    <div class="explorer-code-panel">
+                        
+                        <!-- SQL File Selector -->
+                        <div class="code-selector-card card-glass">
+                            <div class="panel-header flex-header">
+                                <h3><i class="fa-solid fa-code"></i> SQL Scripts</h3>
+                                <select id="sqlFileSelect" class="styled-select">
+                                    <!-- Dynamic SQL options -->
+                                </select>
+                            </div>
+                            
+                            <!-- Editor Window -->
+                            <div class="editor-container">
+                                <div class="editor-header">
+                                    <div class="window-dots">
+                                        <span class="dot-red"></span>
+                                        <span class="dot-yellow"></span>
+                                        <span class="dot-green"></span>
+                                    </div>
+                                    <span class="active-filename" id="currentFileName">script.sql</span>
+                                    <button class="copy-btn" id="copyCodeBtn" title="Copy to clipboard">
+                                        <i class="fa-regular fa-copy"></i> Copy
+                                    </button>
+                                </div>
+                                <div class="editor-pre-wrapper">
+                                    <pre><code class="language-sql" id="sqlCodeDisplay">-- SQL code here</code></pre>
+                                </div>
+                            </div>
+                            
+                            <div class="code-footer-actions">
+                                <button class="action-btn run-query-btn" id="runQueryBtn">
+                                    <i class="fa-solid fa-play"></i> Run Query Simulator
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Simulated SQL Terminal Output -->
+                        <div class="terminal-card card-glass">
+                            <div class="panel-header terminal-header">
+                                <h3><i class="fa-solid fa-terminal"></i> Simulated Console Output</h3>
+                                <span class="terminal-status" id="terminalStatus">Ready</span>
+                            </div>
+                            <div class="terminal-body">
+                                <div class="terminal-meta" id="terminalMeta">
+                                    <span>Console connected to SQL Database Server v8.0</span>
+                                </div>
+                                <div class="terminal-table-wrapper" id="terminalTableWrapper">
+                                    <table class="terminal-table" id="terminalResultTable">
+                                        <thead>
+                                            <tr><th>Message</th></tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr><td>Select a query above and click "Run Query Simulator" to view output.</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Libraries via CDN -->
+    <!-- Marked for markdown parsing -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/4.3.0/marked.min.js"></script>
+    <!-- Prism.js for SQL syntax highlighting -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-core.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-sql.min.js"></script>
+    
+    <!-- Application Data and Script -->
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
